@@ -1,20 +1,25 @@
 
-<!--
-    ROSE / FULL OF ROSES
-    A little corner of the internet.
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:24090F,100:650D20&height=220&section=header&text=full%20of%20roses&fontSize=58&fontColor=F2E8E8&fontAlignY=42&animation=fadeIn&fontAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080808&height=35&section=header" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=3000&pause=1000&color=D85B72&center=true&vCenter=true&width=500&lines=hello%2C+I'm+Rose+%E2%9C%BF;developer+in+progress;turning+little+ideas+into+something+real;full+of+roses%2C+full+of+codes." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=13&duration=3500&pause=1200&color=B65A70&center=true&vCenter=true&width=500&lines=welcome+to+my+little+corner+of+the+internet.;a+creative+mind+with+a+terminal.;full+of+roses%2C+full+of+codes." />
 
 <br/><br/>
 
-<em>✦ a digital garden of experiments, ideas & pretty little things ✦</em>
+# FULL OF ROSES.
+
+<sub>CREATIVE DEVELOPMENT &nbsp;·&nbsp; DIGITAL EXPERIMENTS &nbsp;·&nbsp; PERSONAL PROJECTS</sub>
+
+<br/><br/>
+
+<img src="./assets/rose-ascii.png" width="68%" alt="My ASCII art"/>
+
+<br/>
+
+<sub>FIG. 01 — A LITTLE PIECE OF MY DIGITAL WORLD.</sub>
 
 <br/><br/>
 
@@ -22,99 +27,64 @@
 
 ---
 
-<div align="center">
-
-### 𓆩♡𓆪 &nbsp; A LITTLE ABOUT ME
-
-</div>
+### 001 &nbsp; / &nbsp; THE PERSON BEHIND THE SCREEN
 
 ```js
 const rose = {
   name: "Rose",
-  alias: "full of roses",
-  currently: "learning, creating & experimenting",
+  identity: "creative developer",
   interests: [
     "creative coding",
     "digital art",
     "web experiments",
-    "making random ideas real"
+    "building random ideas"
   ],
-  philosophy: "learn → code → create",
-  status: "romanticising the process ♡"
+  approach: "learn → experiment → create",
+  currently: "making things just because."
 };
 ```
 
+<br/>
+
+### 002 &nbsp; / &nbsp; THE INTERESTS
+
 <div align="center">
 
-<br/>
+<img src="https://img.shields.io/badge/CREATIVE_CODING-171113?style=flat-square&labelColor=171113&color=70283C"/>
+<img src="https://img.shields.io/badge/DIGITAL_ART-171113?style=flat-square&labelColor=171113&color=70283C"/>
+<img src="https://img.shields.io/badge/WEB_EXPERIMENTS-171113?style=flat-square&labelColor=171113&color=70283C"/>
+<img src="https://img.shields.io/badge/NEW_IDEAS-171113?style=flat-square&labelColor=171113&color=70283C"/>
 
-### ✿ &nbsp; WHAT I DO
-
-<table>
-<tr>
-<td align="center" width="33%">
-<br/>
-✧
-<br/><br/>
-<b>CODE</b>
-<br/>
-<sub>Building things<br/>one line at a time.</sub>
-<br/><br/>
-</td>
-<td align="center" width="33%">
-<br/>
-❀
-<br/><br/>
-<b>CREATE</b>
-<br/>
-<sub>Experimenting with<br/>visuals & ideas.</sub>
-<br/><br/>
-</td>
-<td align="center" width="33%">
-<br/>
-☾
-<br/><br/>
-<b>EXPLORE</b>
-<br/>
-<sub>Learning something<br/>new every day.</sub>
-<br/><br/>
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 
-### ⟡ &nbsp; LITTLE THINGS I'M INTO
+### 003 &nbsp; / &nbsp; THE CREATIVE ARCHIVE
 
-<img src="https://img.shields.io/badge/Creative%20Coding-181013?style=flat-square&labelColor=181013&color=781F35" />
-<img src="https://img.shields.io/badge/Digital%20Art-181013?style=flat-square&labelColor=181013&color=781F35" />
-<img src="https://img.shields.io/badge/Web%20Experiments-181013?style=flat-square&labelColor=181013&color=781F35" />
-<img src="https://img.shields.io/badge/Learning%20Always-181013?style=flat-square&labelColor=181013&color=781F35" />
-
-<br/><br/>
-
-### ❀ &nbsp; THE CREATIVE CORNER
-
-*Little projects, random experiments, and things made just because.*
+A collection of things I've built, imagined, experimented with, and occasionally obsessed over.
 
 <br/>
 
-<!-- Add your project links here as you create them -->
+<div align="center">
 
-<a href="https://github.com/fullOfRoses">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-781F35?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/fullOfRoses?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_THE_ARCHIVE-70283C?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
+</div>
 
-### ☽ &nbsp; FIND ME ELSEWHERE
+<br/>
+
+### 004 &nbsp; / &nbsp; ELSEWHERE
+
+<div align="center">
 
 <a href="https://www.instagram.com/fullofroses__/">
-<img src="https://img.shields.io/badge/INSTAGRAM-181013?style=for-the-badge&logo=instagram&logoColor=E8A0AC" />
+<img src="https://img.shields.io/badge/INSTAGRAM-171113?style=for-the-badge&logo=instagram&logoColor=D88B9B"/>
 </a>
-&nbsp;
+
 <a href="https://github.com/fullOfRoses">
-<img src="https://img.shields.io/badge/GITHUB-181013?style=for-the-badge&logo=github&logoColor=E8A0AC" />
+<img src="https://img.shields.io/badge/GITHUB-171113?style=for-the-badge&logo=github&logoColor=D88B9B"/>
 </a>
 
 <br/><br/>
@@ -123,14 +93,12 @@ const rose = {
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=13&duration=3500&pause=1500&color=A94C61&center=true&vCenter=true&width=480&lines=made+with+curiosity+%26+a+little+chaos.;see+you+in+the+next+commit+%E2%9C%BF" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=12&duration=4000&pause=1500&color=9E5264&center=true&vCenter=true&width=450&lines=not+everything+needs+a+reason+to+be+created.;see+you+in+the+next+experiment." />
 
 <br/>
 
-<sub>✿ full of roses, full of codes. ✿</sub>
+<sub>© ROSE &nbsp;·&nbsp; MADE WITH CURIOSITY.</sub>
 
 <br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:650D20,50:24090F,100:080808&height=110&section=footer" width="100%" />
 
 </div>
