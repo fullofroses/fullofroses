@@ -1,130 +1,136 @@
 
-<!-- ================= HERO SECTION ================= -->
+<!--
+    ROSE / FULL OF ROSES
+    A little corner of the internet.
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B1725,50:8B2635,100:F5F0E8&height=210&section=header&text=full%20of%20roses&fontSize=55&fontColor=FFF8F0&fontAlignY=38&desc=Code.%20Create.%20Learn.%20Repeat.&descSize=16&descAlignY=60&descColor=F5F0E8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:24090F,100:650D20&height=220&section=header&text=full%20of%20roses&fontSize=58&fontColor=F2E8E8&fontAlignY=42&animation=fadeIn&fontAlign=50" width="100%" />
 
 <br/>
 
-### `hello, world!` 🌹
-
-**A curious mind building things, one line of code at a time.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-fullofroses-5B1725?style=flat-square&logo=github&logoColor=white)](https://github.com/fullofroses)
-
-</div>
-
----
-
-<!-- ================= ABOUT ME ================= -->
-
-## 01. About me
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Full of Roses"
-        self.role = "Computer Science Student"
-        self.interests = [
-            "Programming",
-            "Problem Solving",
-            "Data Structures & Algorithms",
-            "Technology"
-        ]
-        self.mindset = "Always learning, always growing."
-
-    def say_hello(self):
-        print("Turning curiosity into code. 🌹")
-
-
-me = Developer()
-me.say_hello()
-```
-
-I'm a computer science student exploring the world of programming and software development.
-
-I believe you don't have to know everything to get started. I'm here to learn, experiment, make mistakes, build projects and become a better developer along the way.
-
----
-
-<!-- ================= CURRENT JOURNEY ================= -->
-
-## 02. Currently exploring
-
-- 🐍 Python and programming fundamentals
-- 🧩 Data Structures & Algorithms
-- 💻 Problem solving and logical thinking
-- 🌱 Building a strong foundation in computer science
-- ✨ Turning what I learn into practical projects
-
----
-
-<!-- ================= TECH STACK ================= -->
-
-## 03. Tech corner
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,git,github,vscode&theme=light" />
-
-</div>
-
-<p align="center">
-  <sub>Learning, experimenting and expanding my toolkit.</sub>
-</p>
-
----
-
-<!-- ================= GITHUB STATISTICS ================= -->
-
-## 04. GitHub activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fullofroses&show_icons=true&hide_border=true&bg_color=FFF9F5&title_color=8B2635&icon_color=8B2635&text_color=49383A&ring_color=8B2635" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fullofroses&layout=compact&hide_border=true&bg_color=FFF9F5&title_color=8B2635&text_color=49383A" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=3000&pause=1000&color=D85B72&center=true&vCenter=true&width=500&lines=hello%2C+I'm+Rose+%E2%9C%BF;developer+in+progress;turning+little+ideas+into+something+real;full+of+roses%2C+full+of+codes." alt="Typing SVG" />
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=fullofroses&hide_border=true&background=FFF9F5&stroke=D8C9B5&ring=8B2635&fire=8B2635&currStreakLabel=8B2635&sideLabels=49383A&dates=8B735D" />
+<em>✦ a digital garden of experiments, ideas & pretty little things ✦</em>
+
+<br/><br/>
 
 </div>
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+<div align="center">
 
-## 05. Little steps, big progress
+### 𓆩♡𓆪 &nbsp; A LITTLE ABOUT ME
+
+</div>
+
+```js
+const rose = {
+  name: "Rose",
+  alias: "full of roses",
+  currently: "learning, creating & experimenting",
+  interests: [
+    "creative coding",
+    "digital art",
+    "web experiments",
+    "making random ideas real"
+  ],
+  philosophy: "learn → code → create",
+  status: "romanticising the process ♡"
+};
+```
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fullofroses&bg_color=fff9f5&color=8b2635&line=8b2635&point=c49a8b&area=true&hide_border=true" width="100%"/>
+<br/>
 
-</div>
+### ✿ &nbsp; WHAT I DO
+
+<table>
+<tr>
+<td align="center" width="33%">
+<br/>
+✧
+<br/><br/>
+<b>CODE</b>
+<br/>
+<sub>Building things<br/>one line at a time.</sub>
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+❀
+<br/><br/>
+<b>CREATE</b>
+<br/>
+<sub>Experimenting with<br/>visuals & ideas.</sub>
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+☾
+<br/><br/>
+<b>EXPLORE</b>
+<br/>
+<sub>Learning something<br/>new every day.</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+### ⟡ &nbsp; LITTLE THINGS I'M INTO
+
+<img src="https://img.shields.io/badge/Creative%20Coding-181013?style=flat-square&labelColor=181013&color=781F35" />
+<img src="https://img.shields.io/badge/Digital%20Art-181013?style=flat-square&labelColor=181013&color=781F35" />
+<img src="https://img.shields.io/badge/Web%20Experiments-181013?style=flat-square&labelColor=181013&color=781F35" />
+<img src="https://img.shields.io/badge/Learning%20Always-181013?style=flat-square&labelColor=181013&color=781F35" />
+
+<br/><br/>
+
+### ❀ &nbsp; THE CREATIVE CORNER
+
+*Little projects, random experiments, and things made just because.*
+
+<br/>
+
+<!-- Add your project links here as you create them -->
+
+<a href="https://github.com/fullOfRoses">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-781F35?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### ☽ &nbsp; FIND ME ELSEWHERE
+
+<a href="https://www.instagram.com/fullofroses__/">
+<img src="https://img.shields.io/badge/INSTAGRAM-181013?style=for-the-badge&logo=instagram&logoColor=E8A0AC" />
+</a>
+&nbsp;
+<a href="https://github.com/fullOfRoses">
+<img src="https://img.shields.io/badge/GITHUB-181013?style=for-the-badge&logo=github&logoColor=E8A0AC" />
+</a>
+
+<br/><br/>
 
 ---
 
-<!-- ================= PHILOSOPHY ================= -->
+<br/>
 
-<div align="center">
-
-### A little reminder 🌷
-
-*Not every day needs to be extraordinary.*
-
-*Sometimes, showing up and writing one more line of code is enough.*
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=13&duration=3500&pause=1500&color=A94C61&center=true&vCenter=true&width=480&lines=made+with+curiosity+%26+a+little+chaos.;see+you+in+the+next+commit+%E2%9C%BF" />
 
 <br/>
 
-**Learn something. Build something. Grow a little.**
+<sub>✿ full of roses, full of codes. ✿</sub>
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F0E8,50:8B2635,100:5B1725&height=110&section=footer" width="100%"/>
-
-<sub>Made with curiosity, coffee & a little bit of code. ♡</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:650D20,50:24090F,100:080808&height=110&section=footer" width="100%" />
 
 </div>
-
